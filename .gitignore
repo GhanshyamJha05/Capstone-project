@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Model artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# Submission files
+submission.csv
+submission_*.csv
+
+# Data files (users should download from Kaggle)
+data/*.csv
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Package files (can be regenerated)
+submission_package.zip
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Environment variables and API keys
+.env
+.env.local
+*.key
+

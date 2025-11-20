@@ -1,0 +1,5 @@
+# ADK configuration file
+name: kaggle-competition-agent
+version: 1.0.0
+description: Agent for Kaggle machine learning competitions
+

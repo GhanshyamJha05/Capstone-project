@@ -1,0 +1,3 @@
+# This file ensures the data/ directory is tracked in git
+# Users should place train.csv, test.csv, and sample_submission.csv here
+
